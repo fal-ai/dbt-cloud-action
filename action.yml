@@ -4,6 +4,10 @@ branding:
   icon: "cloud"
   color: "orange"
 inputs:
+  dbt_cloud_url:
+    description: dbt Cloud account-specific access URL (no trailing slash)
+    required: false
+    default: https://vq649.us1.dbt.com
   dbt_cloud_token:
     description: dbt Cloud API token
     required: true
