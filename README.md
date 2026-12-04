@@ -1,6 +1,6 @@
 # dbt Cloud action
 
-This action lets you trigger a job run on [dbt Cloud](https://cloud.getdbt.com), fetches the `run_results.json` artifact, and `git checkout`s the branch that was ran by dbt Cloud.
+This action lets you trigger a job run on [dbt Cloud](https://vq649.us1.dbt.com), fetches the `run_results.json` artifact, and `git checkout`s the branch that was ran by dbt Cloud.
 
 Example usage at [fal-ai/fal_bike_example](https://github.com/fal-ai/fal_bike_example)
 
@@ -8,6 +8,7 @@ Example usage at [fal-ai/fal_bike_example](https://github.com/fal-ai/fal_bike_ex
 
 ### Credentials
 
+- `dbt_cloud_url` - dbt Cloud account-specific access URL (default: `https://vq649.us1.dbt.com`)
 - `dbt_cloud_token` - dbt Cloud [API token](https://docs.getdbt.com/docs/dbt-cloud/dbt-cloud-api/service-tokens)
 - `dbt_cloud_account_id` - dbt Cloud Account ID
 - `dbt_cloud_job_id` - dbt Cloud Job ID
